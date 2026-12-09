@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use HarnessBench in your evaluation or research, please cite this repository and the sister ClawBench paper."
+type: software
+title: "HarnessBench: Benchmark for Comparing Agent Harnesses on Everyday Online Tasks"
+version: 0.1.6
+authors:
+  - given-names: Yuxuan
+    family-names: Zhang
+  - name: "HarnessBench Contributors"
+repository-code: "https://github.com/reacher-z/HarnessBench"
+url: "https://pypi.org/project/harness-bench/"
+license: Apache-2.0
+keywords:
+  - agent-harness
+  - agent-evaluation
+  - browser-agent
+  - computer-use
+  - benchmark
+  - llm-evaluation
+references:
+  - type: article
+    title: "ClawBench: Can AI Agents Complete Everyday Online Tasks?"
+    identifiers:
+      - type: other
+        value: "arXiv:2604.08523"
+    url: "https://arxiv.org/abs/2604.08523"
+    year: 2026
