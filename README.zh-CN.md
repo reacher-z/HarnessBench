@@ -356,6 +356,9 @@ harness-bench leaderboard --results-dir ./harness-output/
 | **WebsiteBench** | 从浏览器探索到全栈网站重建的评测基准（70 个真实站点与隐藏测试套件） | [GitHub](https://github.com/TIGER-AI-Lab/WebsiteBench) · [主页](https://website-bench.com/) |
 | **WebHarbor** | 153 个 Docker 化真实网站镜像与 3,518 个 Harbor 任务，用于可复现离线 GUI 智能体评测与 RL | [GitHub](https://github.com/aiming-lab/WebHarbor) · [论文](https://arxiv.org/abs/2611.03634) |
 | **Awesome-REA** | 面向网站与软件逆向分析工具、案例与论文的源码核验目录 | [GitHub](https://github.com/reacher-z/Awesome-REA) · [主页](https://awesomerea.org/) |
+| **HarnessDev** | 在留出任务上评测 Harness 的构建和迭代，报告任务完成率和执行 token 开销 | [论文](https://arxiv.org/abs/2609.01437) · [评测协议](https://arxiv.org/html/2609.01437v1#S3.SS4) |
+
+在同一基准上比较不同 Harness 版本时，请记录执行模型、Harness 版本、留出任务划分和执行 token 预算。
 
 ## 社区
 

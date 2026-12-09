@@ -414,6 +414,9 @@ We welcome adapters for new harnesses, especially ones that survive the [30-agen
 | **WebsiteBench** | Full-stack website reconstruction benchmark from browser exploration (70 sites, hidden test suites) | [GitHub](https://github.com/TIGER-AI-Lab/WebsiteBench) · [Site](https://website-bench.com/) |
 | **WebHarbor** | 153 Dockerized real-website mirrors and 3,518 Harbor tasks for reproducible offline GUI-agent evaluation and RL | [GitHub](https://github.com/aiming-lab/WebHarbor) · [Paper](https://arxiv.org/abs/2611.03634) |
 | **Awesome-REA** | Source-reviewed catalog of tools, cases, and papers for reverse-engineering websites and software | [GitHub](https://github.com/reacher-z/Awesome-REA) · [Site](https://awesomerea.org/) |
+| **HarnessDev** | Evaluates harness creation and evolution with held-out tasks, reporting task success and execution-token cost | [Paper](https://arxiv.org/abs/2609.01437) · [Evaluation protocol](https://arxiv.org/html/2609.01437v1#S3.SS4) |
+
+When comparing harness variants on the same benchmark, record the executor model, harness revisions, held-out task split, and execution-token budget.
 
 ## Community
 
