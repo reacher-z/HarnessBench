@@ -391,17 +391,17 @@ harness-bench leaderboard --results-dir ./harness-output/
 
 ## 引用
 
-<!-- Placeholder: replace with full arXiv block once preprint is submitted. -->
-
-如果 HarnessBench 对你的研究有帮助，请引用：
+使用 HarnessBench 开展实验时，请通过 [CITATION.cff](CITATION.cff) 引用软件及所用版本。介绍评测任务与基准协议时，请引用 [ClawBench 正式论文](https://aclanthology.org/2026.findings-emnlp.447/)。也可以阅读 [arXiv 预印本](https://arxiv.org/abs/2604.08523)。
 
 ```bibtex
-@misc{zhang2026harnessbench,
-  title        = {HarnessBench: Comparing Agentic Harnesses on Everyday Online Tasks},
-  author       = {Yuxuan Zhang and Yubo Wang and Yipeng Zhu and Penghui Du and Junwen Miao and Xuan Lu and Wendong Xu and Yunzhuo Hao and Songcheng Cai and Xiaochen Wang and Huaisong Zhang and Xian Wu and Yi Lu and Minyi Lei and Kai Zou and Huifeng Yin and Ping Nie and Liang Chen and Dongfu Jiang and Wenhu Chen and Kelsey R. Allen},
-  year         = {2026},
-  note         = {Preprint in preparation},
-  howpublished = {\url{https://github.com/reacher-z/HarnessBench}}
+@inproceedings{zhang-etal-2026-clawbench,
+  title = {{ClawBench}: Can {AI} Agents Complete Everyday Online Tasks?},
+  author = {Zhang, Yuxuan and Wang, Yubo and Zhu, Yipeng and Du, Penghui and Miao, Junwen and Lu, Xuan and Li, Zhuofeng and Qu, Xingwei and Guo, Zhengkang and Shen, Yuanzhe and Song, Dingjie and Zhou, Han and Zheng, Tuney and Wu, Xian and Yu, Hao and Cai, Songcheng and Lu, Yi and Hao, Yunzhuo and Lei, Minyi and Chen, Liang and Zou, Kai and Yin, Huifeng and XU, Wendong and Jiang, Dongfu and Nie, Ping and Liu, Jiaheng and Chen, Wenhu and Allen, Kelsey R},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+  year = {2026},
+  pages = {9386--9408},
+  doi = {10.18653/2026.findings-emnlp.447},
+  url = {https://aclanthology.org/2026.findings-emnlp.447/}
 }
 ```
 
