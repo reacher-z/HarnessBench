@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/reacher-z/ClawBench"><img src="https://img.shields.io/badge/Sister%20Project%20%E2%86%92%20ClawBench-D97706?style=for-the-badge&labelColor=0F172A&color=F59E0B" alt="姊妹项目 ClawBench" /></a>
+  <a href="https://github.com/TIGER-AI-Lab/ClawBench"><img src="https://img.shields.io/badge/Sister%20Project%20%E2%86%92%20ClawBench-D97706?style=for-the-badge&labelColor=0F172A&color=F59E0B" alt="姊妹项目 ClawBench" /></a>
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 
 <p align="center">
   想固定 Harness、比较不同<i>基础模型</i>？去看我们的姊妹项目
-  <a href="https://github.com/reacher-z/ClawBench"><b>ClawBench</b></a>
+  <a href="https://github.com/TIGER-AI-Lab/ClawBench"><b>ClawBench</b></a>
   &nbsp;&mdash;&nbsp; 同一套评测流水线，正交维度。
 </p>
 
@@ -108,7 +108,7 @@ uv tool install harness-bench && harness-bench
 git clone https://github.com/reacher-z/HarnessBench.git && cd HarnessBench && uv run harness-bench
 ```
 
-**前置依赖：** [Python 3.10+](https://python.org)、[uv](https://docs.astral.sh/uv/)，以及一个容器引擎 -- [Docker](https://www.docker.com/) **或** [Podman](https://podman.io/)。和 ClawBench 一样会自动探测；通过 `export CONTAINER_ENGINE=docker` 强制选择。
+**前置依赖：** [Python 3.11+](https://python.org)、[uv](https://docs.astral.sh/uv/)，以及一个容器引擎 -- [Docker](https://www.docker.com/) **或** [Podman](https://podman.io/)。和 ClawBench 一样会自动探测；通过 `export CONTAINER_ENGINE=docker` 强制选择。
 
 **1. 列出已注册的 Harness：**
 
@@ -164,7 +164,7 @@ harness-bench leaderboard --results-dir ./harness-output/
 
 | Harness | 上游 | 运行时 | 云端？ | 是什么 |
 |---------|------|:------:|:------:|--------|
-| `openclaw` | [reacher-z/ClawBench](https://github.com/reacher-z/ClawBench) | Python | &mdash; | 参考 Harness，与 ClawBench 共享。所有对比的基线。 |
+| `openclaw` | [TIGER-AI-Lab/ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) | Python | &mdash; | 参考 Harness，与 ClawBench 共享。所有对比的基线。 |
 | `hermes` | [nousresearch/hermes-agent](https://github.com/nousresearch/hermes-agent) | Python | &mdash; | Hermes 风格的 tool-use 循环，带显式 plan/act 步骤。 |
 | `claw-code` | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | Rust | &mdash; | 原生 Rust agent 循环，无 GIL 并发。 |
 | `browser-use` | [browser-use/browser-use](https://github.com/browser-use/browser-use) | Python | &mdash; | 社区热门的 Playwright-based harness。 |
@@ -290,7 +290,7 @@ harness-bench leaderboard --results-dir ./harness-output/
    包含五层录制                      逐字一致）
 ```
 
-见 [ClawBench 的评测指南](https://github.com/reacher-z/ClawBench/blob/main/eval/README.md) -- 录制格式一致，ClawBench `eval/` 目录里的每个工具都能直接在 HarnessBench 的输出上跑。
+见 [ClawBench 的评测指南](https://github.com/TIGER-AI-Lab/ClawBench/blob/main/eval/README.md) -- 录制格式一致，ClawBench `eval/` 目录里的每个工具都能直接在 HarnessBench 的输出上跑。
 
 <br/>
 
@@ -348,6 +348,15 @@ harness-bench leaderboard --results-dir ./harness-output/
 - 提交我们还没跑过的 harness + model 对的排行榜条目
 - 挑一个 [good first issue](https://github.com/reacher-z/HarnessBench/labels/good%20first%20issue)
 
+## 相关基准与资源
+
+| 项目 | 定位 | 链接 |
+|---|---|---|
+| **ClawBench** *（EMNLP 2026 Findings）* | 姊妹基准：固定 Harness、在日常真实网站任务上评测不同浏览器智能体模型 | [GitHub](https://github.com/TIGER-AI-Lab/ClawBench) · [论文](https://arxiv.org/abs/2604.08523) |
+| **WebsiteBench** | 从浏览器探索到全栈网站重建的评测基准（70 个真实站点与隐藏测试套件） | [GitHub](https://github.com/TIGER-AI-Lab/WebsiteBench) · [主页](https://website-bench.com/) |
+| **WebHarbor** | 153 个 Docker 化真实网站镜像与 3,518 个 Harbor 任务，用于可复现离线 GUI 智能体评测与 RL | [GitHub](https://github.com/aiming-lab/WebHarbor) · [论文](https://arxiv.org/abs/2611.03634) |
+| **Awesome-REA** | 面向网站与软件逆向分析工具、案例与论文的源码核验目录 | [GitHub](https://github.com/reacher-z/Awesome-REA) · [主页](https://awesomerea.org/) |
+
 ## 社区
 
 <table>
@@ -360,18 +369,18 @@ harness-bench leaderboard --results-dir ./harness-output/
 <sub><b>英文社区</b><br/>与 ClawBench 共享</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://github.com/reacher-z/ClawBench/blob/main/docs/community.md#%E5%BE%AE%E4%BF%A1%E7%BE%A4-chinese">
+<a href="https://github.com/TIGER-AI-Lab/ClawBench#community">
 <img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E7%BE%A4-%E5%8A%A0%E5%85%A5-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信群">
 </a>
 <br/>
 <sub><b>中文社区</b><br/>研究者、开发者、贡献者交流</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://github.com/reacher-z/HarnessBench/discussions">
-<img src="https://img.shields.io/badge/GitHub-Discussions-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Discussions">
+<a href="https://github.com/reacher-z/HarnessBench/issues">
+<img src="https://img.shields.io/badge/GitHub-Issues-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Issues">
 </a>
 <br/>
-<sub><b>异步问答</b><br/>可搜索、长文、永久</sub>
+<sub><b>问题与反馈</b><br/>可搜索、长文、永久</sub>
 </td>
 </tr>
 </table>
@@ -382,17 +391,17 @@ harness-bench leaderboard --results-dir ./harness-output/
 
 ## 引用
 
-<!-- Placeholder: replace with full arXiv block once preprint is submitted. -->
-
-如果 HarnessBench 对你的研究有帮助，请引用：
+使用 HarnessBench 开展实验时，请通过 [CITATION.cff](CITATION.cff) 引用软件及所用版本。介绍评测任务与基准协议时，请引用 [ClawBench 正式论文](https://aclanthology.org/2026.findings-emnlp.447/)。也可以阅读 [arXiv 预印本](https://arxiv.org/abs/2604.08523)。
 
 ```bibtex
-@misc{zhang2026harnessbench,
-  title        = {HarnessBench: Comparing Agentic Harnesses on Everyday Online Tasks},
-  author       = {Yuxuan Zhang and Yubo Wang and Yipeng Zhu and Penghui Du and Junwen Miao and Xuan Lu and Wendong Xu and Yunzhuo Hao and Songcheng Cai and Xiaochen Wang and Huaisong Zhang and Xian Wu and Yi Lu and Minyi Lei and Kai Zou and Huifeng Yin and Ping Nie and Liang Chen and Dongfu Jiang and Wenhu Chen and Kelsey R. Allen},
-  year         = {2026},
-  note         = {Preprint in preparation},
-  howpublished = {\url{https://github.com/reacher-z/HarnessBench}}
+@inproceedings{zhang-etal-2026-clawbench,
+  title = {{ClawBench}: Can {AI} Agents Complete Everyday Online Tasks?},
+  author = {Zhang, Yuxuan and Wang, Yubo and Zhu, Yipeng and Du, Penghui and Miao, Junwen and Lu, Xuan and Li, Zhuofeng and Qu, Xingwei and Guo, Zhengkang and Shen, Yuanzhe and Song, Dingjie and Zhou, Han and Zheng, Tuney and Wu, Xian and Yu, Hao and Cai, Songcheng and Lu, Yi and Hao, Yunzhuo and Lei, Minyi and Chen, Liang and Zou, Kai and Yin, Huifeng and XU, Wendong and Jiang, Dongfu and Nie, Ping and Liu, Jiaheng and Chen, Wenhu and Allen, Kelsey R},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+  year = {2026},
+  pages = {9386--9408},
+  doi = {10.18653/2026.findings-emnlp.447},
+  url = {https://aclanthology.org/2026.findings-emnlp.447/}
 }
 ```
 
