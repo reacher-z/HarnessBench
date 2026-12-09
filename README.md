@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/reacher-z/ClawBench"><img src="https://img.shields.io/badge/Sister%20Project%20%E2%86%92%20ClawBench-D97706?style=for-the-badge&labelColor=0F172A&color=F59E0B" alt="Sister project of ClawBench" /></a>
+  <a href="https://github.com/TIGER-AI-Lab/ClawBench"><img src="https://img.shields.io/badge/Sister%20Project%20%E2%86%92%20ClawBench-D97706?style=for-the-badge&labelColor=0F172A&color=F59E0B" alt="Sister project of ClawBench" /></a>
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 
 <p align="center">
   If you want to compare <i>base models</i> on a fixed harness, check out our sister project
-  <a href="https://github.com/reacher-z/ClawBench"><b>ClawBench</b></a>
+  <a href="https://github.com/TIGER-AI-Lab/ClawBench"><b>ClawBench</b></a>
   &nbsp;&mdash;&nbsp; same pipeline, orthogonal axis.
 </p>
 
@@ -221,7 +221,7 @@ https://github.com/user-attachments/assets/placeholder-browseruse-ubereats
 
 | Harness | Upstream | Runtime | Cloud? | What it is |
 |---------|----------|:-------:|:------:|------------|
-| `openclaw` | [reacher-z/ClawBench](https://github.com/reacher-z/ClawBench) | Python | &mdash; | Reference harness, shared with ClawBench. The baseline everyone gets compared against. |
+| `openclaw` | [TIGER-AI-Lab/ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) | Python | &mdash; | Reference harness, shared with ClawBench. The baseline everyone gets compared against. |
 | `hermes` | [nousresearch/hermes-agent](https://github.com/nousresearch/hermes-agent) | Python | &mdash; | Hermes-style tool-use loop with explicit plan/act steps. |
 | `claw-code` | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | Rust | &mdash; | Rust-native agent loop, zero-GIL concurrency. |
 | `browser-use` | [browser-use/browser-use](https://github.com/browser-use/browser-use) | Python | &mdash; | Community-favorite Playwright-based harness. |
@@ -348,7 +348,7 @@ Evaluation is inherited verbatim from ClawBench -- post-session judge comparing 
    with 5-layer recordings         (same rubric, same prompt)
 ```
 
-See [ClawBench's eval guide](https://github.com/reacher-z/ClawBench/blob/main/eval/README.md) -- since the recording format is identical, every tool in ClawBench's `eval/` works unchanged on HarnessBench output.
+See [ClawBench's eval guide](https://github.com/TIGER-AI-Lab/ClawBench/blob/main/eval/README.md) -- since the recording format is identical, every tool in ClawBench's `eval/` works unchanged on HarnessBench output.
 
 <br/>
 
@@ -406,6 +406,15 @@ We welcome adapters for new harnesses, especially ones that survive the [30-agen
 - Submit a leaderboard entry for a harness + model pair we haven't scored
 - File a [good first issue](https://github.com/reacher-z/HarnessBench/labels/good%20first%20issue)
 
+## Related Benchmarks & Resources
+
+| Project | Focus | Links |
+|---|---|---|
+| **ClawBench** *(EMNLP 2026 Findings)* | Sister benchmark evaluating browser AI agents on everyday live-website tasks (fixed harness, vary model) | [GitHub](https://github.com/TIGER-AI-Lab/ClawBench) · [Paper](https://arxiv.org/abs/2604.08523) |
+| **WebsiteBench** | Full-stack website reconstruction benchmark from browser exploration (70 sites, hidden test suites) | [GitHub](https://github.com/TIGER-AI-Lab/WebsiteBench) · [Site](https://website-bench.com/) |
+| **WebHarbor** | 153 Dockerized real-website mirrors and 3,518 Harbor tasks for reproducible offline GUI-agent evaluation and RL | [GitHub](https://github.com/aiming-lab/WebHarbor) · [Paper](https://arxiv.org/abs/2611.03634) |
+| **Awesome-REA** | Source-reviewed catalog of tools, cases, and papers for reverse-engineering websites and software | [GitHub](https://github.com/reacher-z/Awesome-REA) · [Site](https://awesomerea.org/) |
+
 ## Community
 
 <table>
@@ -418,18 +427,18 @@ We welcome adapters for new harnesses, especially ones that survive the [30-agen
 <sub><b>English community</b><br/>Shared with ClawBench</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://github.com/reacher-z/ClawBench/blob/main/docs/community.md#%E5%BE%AE%E4%BF%A1%E7%BE%A4-chinese">
+<a href="https://github.com/TIGER-AI-Lab/ClawBench#community">
 <img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E7%BE%A4-%E5%8A%A0%E5%85%A5-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="微信群">
 </a>
 <br/>
 <sub><b>中文社区</b><br/>研究者、开发者、贡献者交流</sub>
 </td>
 <td align="center" width="33%">
-<a href="https://github.com/reacher-z/HarnessBench/discussions">
-<img src="https://img.shields.io/badge/GitHub-Discussions-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Discussions">
+<a href="https://github.com/reacher-z/HarnessBench/issues">
+<img src="https://img.shields.io/badge/GitHub-Issues-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Issues">
 </a>
 <br/>
-<sub><b>Async Q&A</b><br/>Searchable, long-form, permanent</sub>
+<sub><b>Questions &amp; Bugs</b><br/>Searchable, long-form, permanent</sub>
 </td>
 </tr>
 </table>
